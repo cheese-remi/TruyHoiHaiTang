@@ -1,0 +1,19 @@
+# Giao diện người dùng (Streamlit)
+streamlit == 1.32.0
+
+# Cơ sở dữ liệu Vector (Kết nối với Qdrant chạy trên Docker)
+qdrant-client == 1.8.0
+
+# Mô hình ngôn ngữ & Embedding
+torch >= 2.0.0
+sentence-transformers == 2.5.1
+fastembed == 0.2.2
+
+# Xử lý dữ liệu (ETL & Dataset)
+pandas
+datasets
+tqdm
+jsonlines
+
+# Đánh giá & Tính toán (MRR, Recall)
+numpy
